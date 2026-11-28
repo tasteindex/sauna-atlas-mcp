@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.thesaunaatlas/sauna-atlas",
+  "title": "The Sauna Atlas",
+  "description": "The Sauna Atlas (Canada): checked prices, rules and booking links for saunas and Nordic spas.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thesaunaatlas.com/",
+  "remotes": [{ "type": "streamable-http", "url": "https://thesaunaatlas.com/mcp" }]
+}
